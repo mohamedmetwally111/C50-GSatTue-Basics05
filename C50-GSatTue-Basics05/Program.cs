@@ -20,11 +20,17 @@ namespace C50_GSatTue_Basics05
 
             #region Question 3
             //Q3. Add a public string Title; field to Book. Set it and print it from Main.
-            Book book = new Book();
-            book.Title = ".Net";
-            Console.WriteLine(book.Title);
+            //Book book = new Book();
+            //book.Title = ".Net";
+            //Console.WriteLine(book.Title);
             #endregion
 
+            #region Question 4
+            //Q4. Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
+            Book book = new Book();
+            book.EnumGenre = EnumGenre.Science;
+            Console.WriteLine(book.EnumGenre);
+            #endregion
         }
     }
 }
