@@ -41,9 +41,15 @@ namespace C50_GSatTue_Basics05
 
             #region Question 6
             //Q6. Given int genreNumber = 1;, cast it into a Genre value and print the result.
-            int genreNumber = 1;
-            EnumGenre genre = (EnumGenre)genreNumber;
-            Console.WriteLine(genre);
+            //int genreNumber = 1;
+            //EnumGenre genre = (EnumGenre)genreNumber;
+            //Console.WriteLine(genre);
+            #endregion
+
+            #region Question 7
+            //Q7. Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it. 
+            EnumGenre genre = EnumGenre.Fiction;
+            Console.WriteLine(genre.ToString());
             #endregion
         }
     }
