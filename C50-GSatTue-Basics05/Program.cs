@@ -6,9 +6,18 @@ namespace C50_GSatTue_Basics05
     {
         static void Main(string[] args)
         {
+            #region Question 1 
             //Q1. Add a private string password = "secret"; field to a Book class. Try to print it from Main (outside the class). What happens, and why?
+            //Book book = new Book();
+            //Console.WriteLine(book.password); //The program generates a compilation error because the password field is private
+            #endregion
+
+            #region Question 2
+            //Q2. Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
             Book book = new Book();
-            Console.WriteLine(book.password); //The program generates a compilation error because the password field is private
+            Console.WriteLine(book.copiesInStock);//Yes, it compiles successfully because internal members can be accessed from anywhere within the same assembly
+            #endregion
+
         }
     }
 }
