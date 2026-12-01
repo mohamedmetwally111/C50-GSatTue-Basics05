@@ -27,9 +27,17 @@ namespace C50_GSatTue_Basics05
 
             #region Question 4
             //Q4. Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.
-            Book book = new Book();
-            book.EnumGenre = EnumGenre.Science;
-            Console.WriteLine(book.EnumGenre);
+            //Book book = new Book();
+            //book.EnumGenre = EnumGenre.Science;
+            //Console.WriteLine(book.EnumGenre);
+            #endregion
+
+            #region Question 5
+            //Q5. Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            Console.WriteLine((int)EnumGenre.Fiction);
+            Console.WriteLine((int)EnumGenre.NonFiction);
+            Console.WriteLine((int)EnumGenre.Science);
+
             #endregion
         }
     }
